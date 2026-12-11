@@ -1,4 +1,5 @@
 # 🎬 End-to-End Movie Recommendation System Using Machine Learning
+## https://movierecommendedsystem-iwfb4t8ziwvldje6n2lntn.streamlit.app/
 
 An end-to-end, modular, and beginner-friendly Movie Recommendation Engine built with Python, Pandas, SciPy, Scikit-learn, and Streamlit using the **MovieLens Latest Small** dataset.
 
@@ -223,5 +224,5 @@ Developed as an educational, production-ready machine learning workshop project.
 Dataset provided by GroupLens Research, University of Minnesota.
 Licensed under the MIT License.
 
-## movie link  -  https://movierecommendedsystem-iwfb4t8ziwvldje6n2lntn.streamlit.app/
+
 
